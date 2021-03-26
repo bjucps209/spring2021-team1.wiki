@@ -17,6 +17,7 @@ There will be 3 difficulty levels and with each difficulty level there will be 3
 This game will operate on windows 10, and have a GUI interface. The game will load onto a title screen with access to how to play the game and an about screen. Then there will be a Load screen where you will choose levels, players and see a High Score leaderboard. 
 
 ## Sketch
+![](https://github.com/bjucps209/spring2021-team1/blob/main/wikipics/MicrosoftTeams-image.png)
 
 ## Features
 ### B-level: 
