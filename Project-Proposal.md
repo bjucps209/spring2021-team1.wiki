@@ -7,7 +7,8 @@ Good morning! … kind of. You started your day waking up late and now you're hu
 The objective of our game will be: to successfully dodge oncoming traffic. The player will be constantly moving forward with the ability to move left and right, and jump. The speed of the vehicles will depend on the level of the game. The player will have the opportunity to use various powerups to help stay alive.
 
 ## Game Details
-### Game Play: After choosing a difficulty level and and pressing "Start new game" The player will have a car and the objective is to avoid collision with other vehicles by moving to a free lane or jumping over the incoming car. The player player has to go from their home to BJU campus as fast as possible. The player can speed up with power ups and throw bombs to clear roadblocks. The player will have 2 lives and will have opportunity to get powerups to get another one once they lose one. If you hit a something twice before recovering a life, public safety will pull you over and now you're officially late to class. 
+### Game Play: 
+After choosing a difficulty level and and pressing "Start new game" The player will have a car and the objective is to avoid collision with other vehicles by moving to a free lane or jumping over the incoming car. The player player has to go from their home to BJU campus as fast as possible. The player can speed up with power ups and throw bombs to clear roadblocks. The player will have 2 lives and will have opportunity to get powerups to get another one once they lose one. If you hit a something twice before recovering a life, public safety will pull you over and now you're officially late to class. 
 
 ### Point System: 
 You gain more points by completing the course fast. You can gain additional points by collecting bruins bucks of the road. 
