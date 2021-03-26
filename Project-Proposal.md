@@ -44,11 +44,11 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 
 ### A-level: 
 
-- Enhanced animation ( mushroom cloud bombs, etc.) 
+- Enhanced animation (mushroom cloud bombs, etc.) 
 - Enhanced obstacles (cars moving to block you and people walking in front of your car) 
 - Customizing your player and buying extra power ups with bruin bucks. 
 
 Additional features to boost your score beyond the basic functionality level
-- Different course maps. 
+- Different course obstacle layout 
 - Easter eggs
-
+- Secret level: Highway level chase 
