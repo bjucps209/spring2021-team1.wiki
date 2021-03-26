@@ -1,4 +1,4 @@
-# Project Proposal
+# Project Proposal: Public Safety Escape 
 
 ## Overview
 
@@ -8,7 +8,7 @@ The objective of our game will be: to successfully dodge oncoming traffic. The p
 
 ## Game Details
 ### Game Play: 
-After choosing a difficulty level and and pressing "Start new game" The player will have a car and the objective is to avoid collision with other vehicles by moving to a free lane or jumping over the incoming car. The player player has to go from their home to BJU campus as fast as possible. The player can speed up with power ups and throw bombs to clear roadblocks. The player will have 2 lives and will have opportunity to get powerups to get another one once they lose one. If you hit a something twice before recovering a life, public safety will pull you over and now you're officially late to class. 
+After choosing a difficulty level and and pressing "Start new game" The player will have a car and the objective is to avoid collision with other vehicles or items by moving to a free lane or jumping over the incoming car. The player has to go from their home to BJU campus as fast as possible. The player can speed up with power ups and throw bombs to clear roadblocks. The player will have 2 lives and will have opportunity to get powerups to get another one once they lose one. If you hit a something twice before recovering a life, public safety will pull you over and now you're officially late to class. 
 
 ### Point System: 
 You gain more points by completing the course fast. You can gain additional points by collecting bruins bucks of the road. 
@@ -22,15 +22,17 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 
 ## Features
 ### B-level: 
-- High Score Screen
+- High Score Screen 
 - Help Screen
 - Title Screen
 - About Screen
 - Cheat Mode
 - Game Logic
 - Difficulty levels 
-- Basic obstacles (roadblocks) 
-- Basic game play (no animation)
+- Basic obstacles (roadblocks: cars, traffic cones, potholes) 
+- Basic game play 
+- Basic animation and sound 
+- Game save/load
 
 ##### key presses: 
 - D: Blow up the surrounding cars
@@ -41,9 +43,12 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 - Up and Down Arrow Key: Changing Lanes
 
 ### A-level: 
-- Game save/load
-- Animation and sound
+
+- Enhanced animation ( mushroom cloud bombs, etc.) 
+- Enhanced obstacles (cars moving to block you and people walking in front of your car) 
+- Customizing your player and buying extra power ups with bruin bucks. 
 
 Additional features to boost your score beyond the basic functionality level
 - Different course maps. 
+- Easter eggs
 
