@@ -33,12 +33,12 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 - Basic game play (no animation)
 
 ##### key presses: 
-- A: Blow up the surrounding cars
-- D: Super Jump
-- S: Immunity
-- W: disable dying
-- Up: jump
-- Right and Left: Change Lanes
+- D: Blow up the surrounding cars
+- W: Super Jump
+- A: Immunity
+- S: Speed up
+- Space: Jump
+- Up and Down Arrow Key: Changing Lanes
 
 ### A-level: 
 - Game save/load
