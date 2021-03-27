@@ -42,7 +42,7 @@ The Level Designer will create a series of courses for 5, 10 and 15 miles distan
 - Basic game play 
 - Basic animation and sound
 - Game save/load
-##### key presses: 
+#### key presses: 
 Basic: 
 - Space: Jump- use jump to jump over small obstacles such as traffic cones. 
 - Up and Down Arrow Key: Changing Lanes
