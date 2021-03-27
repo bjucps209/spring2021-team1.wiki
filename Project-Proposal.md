@@ -42,6 +42,10 @@ The Level Designer will create a series of courses for 5, 10 and 15 miles distan
 - Basic game play 
 - Basic animation and sound
 - Game save/load
+##### key presses: 
+Basic: 
+- Space: Jump- use jump to jump over small obstacles such as traffic cones. 
+- Up and Down Arrow Key: Changing Lanes
 
 ### A-level: 
 - Adding powerups for the player to use. 
@@ -50,9 +54,6 @@ The Level Designer will create a series of courses for 5, 10 and 15 miles distan
 - Customizing your player and buying extra power ups with bruin bucks. 
 
 ##### key presses: 
-Basic: 
-- Space: Jump- use jump to jump over small obstacles such as traffic cones. 
-- Up and Down Arrow Key: Changing Lanes
 Enhanced: 
 - D: Blow up the surrounding cars
 - W: Super Jump-  use super jump to jump over big obstacles such as other cars 
