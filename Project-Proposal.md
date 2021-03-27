@@ -53,7 +53,7 @@ Basic:
 - Enhanced obstacles (cars moving to block you and people walking in front of your car) 
 - Customizing your player and buying extra power ups with bruin bucks. 
 
-##### key presses: 
+#### key presses: 
 Enhanced: 
 - D: Blow up the surrounding cars
 - W: Super Jump-  use super jump to jump over big obstacles such as other cars 
