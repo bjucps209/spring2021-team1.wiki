@@ -8,14 +8,21 @@ The objective of our game will be: to successfully dodge oncoming traffic. The p
 
 ## Game Details
 ### Game Play: 
-After choosing a difficulty level and and pressing "Start new game" The player will have a car and the objective is to avoid collision with other vehicles or items by moving to a free lane or jumping over the incoming car. The player has to go from their home to BJU campus as fast as possible. The player can speed up with power ups and throw bombs to clear roadblocks. The player will have 2 lives and will have opportunity to get powerups to get another one once they lose one. If you hit a something twice before recovering a life, public safety will pull you over and now you're officially late to class. 
+After choosing a difficulty level and and pressing "Start new game" The player will have a car and the objective is to avoid collision with other vehicles or items by moving to a free lane or jumping over the incoming car. The player has to go from their home to BJU campus as fast as possible. The player can speed up with power ups, throw bombs to clear roadblocks and jump in order to avoid collision. The player will have 2 lives and will have opportunity to get life powerups to get another one once they lose one. If you hit a something twice before recovering a life, public safety will pull you over and now you're officially late to class. 
 
 ### Point System: 
-You gain more points by completing the course fast. You can gain additional points by collecting bruins bucks of the road. 
-### Levels: 
-There will be 3 difficulty levels and with each difficulty level there will be 3 distance levels; a 5, 10, 15 miles distance to cover.  
+You gain more points by completing the course fast. You can gain additional points by collecting bruins bucks on the road. 
+
+### Levels:
+There will be 3 difficulty levels: Slow, Moderate, Fast. These levels differ in the speed in which obstacles approach the player. 
+For each level difficulty there will be 3 level sequences: 5, 10, 15 miles distance. Start off on a short distance of 5 miles away from campus and the once you completed the level you can move on to 10 then 15 miles distance. 
+In the moderate and fast levels the obstacles get smarter and begin to move towards the player to make them lose, i.e. a car switches lanes in front of the player or a bystander walks in front of the player. 
+
 ### Technical Aspects: 
-This game will operate on windows 10, and have a GUI interface. The game will load onto a title screen with access to how to play the game and an about screen. Then there will be a Load screen where you will choose levels, players and see a High Score leaderboard. 
+This game will operate on windows 10, and have a GUI interface. The game will load onto a title screen with access to how to play the game and an about screen. Then there will be a level screen where you will choose levels, players and see a High Score leaderboard. 
+
+### Level Designer: 
+The Level Designer will create a series of courses for 5, 10 and 15 miles distance. They will choose where the obstacles are placed in each level and how/when obstacles attack the player
 
 ## Sketch
 ![](https://github.com/bjucps209/spring2021-team1/blob/main/wikipics/MicrosoftTeams-image.png)
@@ -34,19 +41,22 @@ This game will operate on windows 10, and have a GUI interface. The game will lo
 - Basic animation and sound 
 - Game save/load
 
-##### key presses: 
-- D: Blow up the surrounding cars
-- W: Super Jump
-- A: Immunity
-- S: Speed up
-- Space: Jump
-- Up and Down Arrow Key: Changing Lanes
-
 ### A-level: 
-
+- Adding powerups for the player to use. 
 - Enhanced animation (mushroom cloud bombs, etc.) 
 - Enhanced obstacles (cars moving to block you and people walking in front of your car) 
 - Customizing your player and buying extra power ups with bruin bucks. 
+
+##### key presses: 
+Basic: 
+- Space: Jump- use jump to jump over small obstacles such as traffic cones. 
+- Up and Down Arrow Key: Changing Lanes
+Enhanced: 
+- D: Blow up the surrounding cars
+- W: Super Jump-  use super jump to jump over big obstacles such as other cars 
+- A: Immunity- use Immunity to create a "force field" to prevent dying if you hit something
+- S: Speed up- use Speed up powerups to increase your speed in the game and finish the game faster. 
+
 
 Additional features to boost your score beyond the basic functionality level
 - Different course obstacle layout 
