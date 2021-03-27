@@ -4,6 +4,8 @@
 
 Good morning! … kind of. You started your day waking up late and now you're hurrying to get to class on time so you jump in your car. You keep running into traffic! You must dodge the oncoming traffic and roadblocks to get to BJU. You have the ability to switch lanes to avoid crashing and you can even defy gravity and make your car jump to avoid hitting something! But not all bad things exist on the road, you can get powers ups to speed up, gain lives, blow cars up. Good luck and don't be late! 
 
+Collect all the game Easter eggs and unlock a secret level! 
+
 The objective of our game will be: to successfully dodge oncoming traffic. The player will be constantly moving forward with the ability to move left and right, and jump. The speed of the vehicles will depend on the level of the game. The player will have the opportunity to use various powerups to help stay alive.
 
 ## Game Details
