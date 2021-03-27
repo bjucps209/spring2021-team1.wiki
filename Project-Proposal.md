@@ -24,7 +24,7 @@ In the moderate and fast levels the obstacles get smarter and begin to move towa
 This game will operate on windows 10, and have a GUI interface. The game will load onto a title screen with access to how to play the game and an about screen. Then there will be a level screen where you will choose levels, players and see a High Score leaderboard. 
 
 ### Level Designer: 
-The Level Designer will create a series of courses for 5, 10 and 15 miles distance. They will choose where the obstacles are placed in each level and how/when obstacles attack the player
+The Level Designer will create a series of courses for 5, 10 and 15 miles distance. They will choose where the obstacles are placed in each level and how/when obstacles attack the player. They will also design a secret level that will unlock once all the Easter eggs are collected. This level is a highway high speed chase where no powerups will be used and they have to outrun the cops as long as possible. 
 
 ## Sketch
 ![](https://github.com/bjucps209/spring2021-team1/blob/main/wikipics/MicrosoftTeams-image.png)
@@ -42,6 +42,7 @@ The Level Designer will create a series of courses for 5, 10 and 15 miles distan
 - Basic game play 
 - Basic animation and sound
 - Game save/load
+
 #### key presses: 
 Basic: 
 - Space: Jump- use jump to jump over small obstacles such as traffic cones. 
