@@ -35,10 +35,10 @@ The Level Designer will create a series of courses for 5, 10 and 15 miles distan
 - About Screen
 - Cheat Mode
 - Game Logic
-- Difficulty levels 
-- Basic obstacles (roadblocks: cars, traffic cones, potholes) 
+- Difficulty levels and level sequences 
+- Basic obstacles (static roadblocks: cars, traffic cones, potholes) 
 - Basic game play 
-- Basic animation and sound 
+- Basic animation and sound
 - Game save/load
 
 ### A-level: 
