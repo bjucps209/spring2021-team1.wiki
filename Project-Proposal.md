@@ -14,7 +14,9 @@ After choosing a difficulty level and and pressing "Start new game" The player w
 You gain more points by completing the course fast. You can gain additional points by collecting bruins bucks on the road. 
 
 ### Levels:
+#### Difficulty Level:
 There will be 3 difficulty levels: Slow, Moderate, Fast. These levels differ in the speed in which obstacles approach the player. 
+#### Level Sequence:
 For each level difficulty there will be 3 level sequences: 5, 10, 15 miles distance. Start off on a short distance of 5 miles away from campus and the once you completed the level you can move on to 10 then 15 miles distance. 
 In the moderate and fast levels the obstacles get smarter and begin to move towards the player to make them lose, i.e. a car switches lanes in front of the player or a bystander walks in front of the player. 
 
