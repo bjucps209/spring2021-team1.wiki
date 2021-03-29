@@ -2,7 +2,7 @@
 
 ## Overview
 
-Good morning! … kind of. You started your day waking up late and now you're hurrying to get to class on time so you jump in your car. You keep running into traffic! You must dodge the oncoming traffic and roadblocks to get to BJU. You have the ability to switch lanes to avoid crashing and you can even defy gravity and make your car jump to avoid hitting something! But not everything on the road is bad: you can get powerups to speed up, gain lives, and blow cars up. Collect all the game Easter eggs and unlock a secret level! 
+Good morning! … kind of. You started your day waking up late and now you're hurrying to get to class on time so you jump in your car. You keep running into traffic! You must dodge the oncoming traffic and roadblocks to get to BJU. You have the ability to switch lanes to avoid crashing and you can even defy gravity and make your car jump to avoid hitting something! But not everything on the road is bad: you can get powerups to gain lives, and blow cars up. Collect all the game Easter eggs and unlock a secret level! 
 
 Good luck and don't be late! 
 
