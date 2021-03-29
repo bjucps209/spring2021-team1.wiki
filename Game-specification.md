@@ -1,1 +1,0 @@
-Detailed specification of game functionality
