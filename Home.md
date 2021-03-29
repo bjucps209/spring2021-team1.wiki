@@ -6,8 +6,8 @@ Each team member is expected to contribute 30-50 hours of time over the one mont
 
 
 ### due dates:
-4/3 project design 
-4/10 project alpha 
-4/17 project beta 
-4/24 Release Candidate
-4/28 Final Release 
+- 4/3 project design 
+- 4/10 project alpha 
+- 4/17 project beta 
+- 4/24 Release Candidate
+- 4/28 Final Release 
