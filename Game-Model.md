@@ -1,62 +1,62 @@
 ![](https://raw.githubusercontent.com/bjucps209/spring2021-team1/main/Game%20Model%20(1).png)
 
-##Enums
-###State
+## Enums
+### State
 - jump
 - left
 - right
 - speedup
 - moving
 
-###PowerUp
+### PowerUp
 - immunity
 - blowup
 - superjump
 - coins
 
-###Traffic
+### Traffic
 - cars
 - people
 - truck
 - potholes
 
-###Lane
+### Lane
 - A
 - B
 - C
 
-##Player
-###Variable
+## Player
+### Variable
 - Player: State of the player starts off by moving
 - x: integer of the player
 - y: integer of the player
 
-###Method
+### Method
 - Player(): constructor of the class that takes State of the player, and also x and y
 - SpeedUp(): speeds up the player
 - leftLane(): changes to the left lane if available
 - rightLane(): changes to the right lane if available
 - getCurrentState(): gets which Lane they are at
 
-##Coordinate
-###Variable
+## Coordinate
+### Variable
 - x: integer of the player
 - y: integer of the player
 
-###Methods
+### Methods
 - Coordinate(): constructor that has parameter of x and y
 - setX() & setY(): parameter of intx
 - getX() & getY(): return intx and inty
 
-##Road
-###Variable
+## Road
+### Variable
 - gameOver: checking if its over with bool
 - cheatOn: if the cheatmode is on
 - player: creating instance of player
 - time: integer of the time
 - distance: integer of the distance
 
-###Method
+### Method
 - Road(): constructor of the road
 - addObjectA(): putting object on lane A with parameter of RoadBlock
 - addObjectB(): putting object on lane B with parameter of RoadBlock
