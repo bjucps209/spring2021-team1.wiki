@@ -7,3 +7,4 @@ CpS209 - public safety escape
 | 3/25/21| team meeting for brainstorming game ideas|1|
 | 3/26/21| wrote team proposal intro| 1 | 
 | 3/30/21|Team meeting about deciding on class | 1 |
+| 4/3/21|Working on design | 3.5 |
