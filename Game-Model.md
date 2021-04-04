@@ -66,3 +66,5 @@
 - save(): save the game
 - loading(): loading the game
 - getObject(): gets the object that is at the certain x
+
+Jacky reviewed it and she asked about creating the Road, but I explained what it was for. There was no recommendation. 
