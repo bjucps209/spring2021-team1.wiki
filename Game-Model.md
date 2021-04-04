@@ -1,1 +1,1 @@
-Detailed design document
+![](https://raw.githubusercontent.com/bjucps209/spring2021-team1/main/Game%20Model.png)
