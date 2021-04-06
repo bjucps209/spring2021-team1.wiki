@@ -18,10 +18,10 @@ Each team member is expected to contribute 30-50 hours of time over the one mont
 - [https://github.com/bjucps209/spring2021-team1/wiki/Road-Map](Road Map)
 
 # Design Documents
-- [Game Model](https://github.com/bjucps209/spring2021-team1/wiki/Game-Model)
-- [Serialization](https://github.com/bjucps209/spring2021-team1/wiki/Serialization-Design)
-- [Level Design](https://github.com/bjucps209/spring2021-team1/wiki/Level-Design)
-- [Auxiliary](https://github.com/bjucps209/spring2021-team1/wiki/High-Score-Design)
+- [Game Model](https://github.com/bjucps209/spring2021-team1/wiki/Game-Model)- Cathey
+- [Serialization](https://github.com/bjucps209/spring2021-team1/wiki/Serialization-Design)- Estelle
+- [Level Design](https://github.com/bjucps209/spring2021-team1/wiki/Level-Design)- Fleurant
+- [Auxiliary](https://github.com/bjucps209/spring2021-team1/wiki/High-Score-Design)- Ortiz
 
 # Project Journals
 - [Cathey](https://github.com/bjucps209/spring2021-team1/wiki/CatheyJournal)
