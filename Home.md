@@ -13,9 +13,9 @@ Each team member is expected to contribute 30-50 hours of time over the one mont
 - 4/28 Final Release
 
 # Others
-- [https://github.com/bjucps209/spring2021-team1/wiki/2.-Project-Proposal](Project Proposal)
-- [https://github.com/bjucps209/spring2021-team1/wiki/3.-Game-specification](Game Specification)
-- [https://github.com/bjucps209/spring2021-team1/wiki/Road-Map](Road Map)
+- [Project Proposal](https://github.com/bjucps209/spring2021-team1/wiki/2.-Project-Proposal)
+- [Game Specification](https://github.com/bjucps209/spring2021-team1/wiki/3.-Game-specification)
+- [Road Map](https://github.com/bjucps209/spring2021-team1/wiki/Road-Map)
 
 # Design Documents
 - [Game Model](https://github.com/bjucps209/spring2021-team1/wiki/Game-Model)- Cathey
