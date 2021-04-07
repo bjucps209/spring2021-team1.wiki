@@ -1,5 +1,6 @@
+# File format
 The high score file will be a text file. 
-A single line will contain the player's name and the score. 
+A single line will contain the player's name and the score using a , delimiter 
 
 example: 
 
