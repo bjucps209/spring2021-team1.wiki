@@ -3,5 +3,11 @@ A single line will contain the level difficulty, distance level, the player name
 
 example: 
 
-EASY, TEN, Jackie, 800
-MED, FIVE, Aya, 900
+- Jackie, 800
+- Aya, 900
+- Brigs, 1000
+
+
+
+Peer review: 4/3/21 at 11:45 pm done by Aya Cathey 
+no recommendations given and none were done. 
