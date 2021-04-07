@@ -7,4 +7,4 @@ CSP 209 - public safety escape
 | 3/25/21| team meeting for brainstorming game ideas|1|
 | 3/26/21| wrote and edited for the project proposal| 3 | 
 | 3/30/21|Team meeting about deciding on classes and code organization |1| 
-| 4/2/21 | Worked on project design | 6 | 
+| 4/3/21 | Worked on project design | 5 | 
