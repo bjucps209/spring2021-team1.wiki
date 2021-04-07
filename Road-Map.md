@@ -1,11 +1,15 @@
 # Alpha (4/10)
 
-| Who |What |Required or Optional | Not Started, In Progress, Complete|
-| :----------- | :-----------: |--------:| --------:| 
-|Aya| Make the model part for player and road work, and connecting view to model |Required| Not Started |
-|Jacky | High scores | Required | Not Started | 
-|William's| Make the roads for all of the combination of games| Required | Not Started |
-|Briggs | Make sure serialization is working with the implementation we are to do.| Required | Not Started |
+| What | Who |Required or Optional | Not Started, In Progress, Complete|
+| :----------- | :-----------: |--------:| --------:| --------:|  
+|Title Screen & User Start Game| Jacky | Required | Not Started |
+|Gameplay Basic| Aya | Required | Not Started |
+|Save/Load| Briggs| Optional | In Progress |
+|New High Score Screen | Jacky | Required | Not Started |
+|Difficulty/Level Sequence| Aya & William's| Required | Not Started |
+|Cheat Mode| Briggs| Required | Not Started |
+|User Control | William's & Aya| Required | Not Started |
+
 
 # Beta (4/17)
 
