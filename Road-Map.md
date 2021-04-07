@@ -1,7 +1,7 @@
 # Alpha (4/10)
 
 | What | Who |Required or Optional | Not Started, In Progress, Complete|
-| :----------- | :-----------: |--------:| --------:| --------:|  
+| :----------- | :-----------: |--------:| --------:| 
 |Title Screen & User Start Game| Jacky | Required | Not Started |
 |Gameplay Basic| Aya | Required | Not Started |
 |Save/Load| Briggs| Optional | In Progress |
