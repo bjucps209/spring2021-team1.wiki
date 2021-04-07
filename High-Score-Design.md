@@ -4,8 +4,8 @@ A single line will contain the level difficulty, distance level, the player name
 example: 
 
   Jackie, 800  
-- Aya, 900
-- Brigs, 1000
+  Aya, 900  
+  Brigs, 1000  
 
 
 
