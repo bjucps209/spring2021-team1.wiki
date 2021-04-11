@@ -11,3 +11,4 @@ CSP 209 - public safety escape
 | 4/7/21 | worked on high scores functionality | 1.5 |
 | 4/8/21 | worked on High score writer | 2 |
 | 4/10/21 | worked on key press functionality | 4 |
+|4/9/21 | group call and worked on High Score writer| 2 |
