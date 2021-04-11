@@ -17,7 +17,7 @@ PlayerHighScore stores the information for one player. There is a information me
 
 ```
 # Code Links
-AllHighScores text file class class: 
+AllHighScores text file class class: https://github.com/bjucps209/spring2021-team1/blob/main/javafx_project_template/src/AllHighScore.java
 PlayerHighScore:
 
 # Peer review:
