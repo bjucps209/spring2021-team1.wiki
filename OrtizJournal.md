@@ -9,3 +9,5 @@ CSP 209 - public safety escape
 | 3/30/21|Team meeting about deciding on classes and code organization |1| 
 | 4/3/21 | Worked on project design | 5 | 
 | 4/7/21 | worked on high scores functionality | 1.5 |
+| 4/8/21 | worked on High score writer | 2 |
+| 4/10/21 | worked on key press functionality | 4 |
