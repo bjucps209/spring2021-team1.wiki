@@ -28,3 +28,5 @@ Each team member is expected to contribute 30-50 hours of time over the one mont
 - [Estelle](https://github.com/bjucps209/spring2021-team1/wiki/EstelleJournal)
 - [Ortiz](https://github.com/bjucps209/spring2021-team1/wiki/OrtizJournal)
 - [William's](https://github.com/bjucps209/spring2021-team1/wiki/Williams'sJournal)
+
+
