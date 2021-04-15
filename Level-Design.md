@@ -1,5 +1,5 @@
 ## Level Design
- The class level design takes in a parameter of either the sequence or difficulty level. The build design build a road with obstacles chosen by the player.
+ The class level design level sequence which define how long the pane is. The build design build a road with obstacles chosen by the player. The player can drag and drop obstacles and create their own level. 
 
 
 
