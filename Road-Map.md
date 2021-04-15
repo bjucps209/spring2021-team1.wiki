@@ -3,8 +3,7 @@
 | What | Who |Required or Optional | Not Started, In Progress, Complete|
 | :----------- | :-----------: |--------:| --------:| 
 |Title Screen | Williams & Jackie| Required | Finished |
-
-
+|basic funcationally| Williams | Required | Finished |
 
 # Beta (4/17)
 
