@@ -14,6 +14,9 @@ CSP 209 - public safety escape
 |4/8/21 | Road Map | 1 hour |
 |4/9/21 | Design and GUI | 4 hours |
 |4/10/21 | Design and GUI | 10 hours |
+|4/15/21 | Design and GUI | 2 hours |
+|4/17/21 | Design and GUI | 8 hours |
+
 
 
 
