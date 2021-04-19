@@ -4,11 +4,14 @@ CSP 209 - public safety escape
 
 | Date |Tasks Accomplished |time spent (hours) |
 | :----------- | :-----------: |--------:| 
-| 3/25/21| team meeting for brainstorming game ideas|1|
-| 3/26/21| wrote and edited for the project proposal| 3 | 
-| 3/30/21|Team meeting about deciding on classes and code organization |1| 
-| 4/3/21 | Worked on project design | 5 | 
-| 4/7/21 | worked on high scores functionality | 1.5 |
-| 4/8/21 | worked on High score writer | 2 |
-| 4/10/21 | worked on key press functionality | 4 |
-|4/9/21 | group call and worked on High Score writer| 2 |
+| 3/25/21 | team meeting for brainstorming game ideas|1|
+| 3/26/21 | wrote and edited for the project proposal| 3 | 
+| 3/30/21 |Team meeting about deciding on classes and code organization |1| 
+| 4/3/21  | Worked on project design | 5 | 
+| 4/7/21  | worked on high scores functionality | 1.5 |
+| 4/8/21  | worked on High score writer | 2 |
+| 4/10/21 | worked on keypress functionality | 4 |
+| 4/9/21  | group call and worked on High Score writer| 2 |
+| 4/16/21 | worked on collision detection| 2 | 
+| 4/17/21 | worked on beta | 2 |
+| 4/19/21 | worked on high scores save and gui | 1 |
