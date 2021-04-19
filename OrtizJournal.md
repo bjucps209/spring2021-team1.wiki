@@ -14,4 +14,6 @@ CSP 209 - public safety escape
 | 4/9/21  | group call and worked on High Score writer| 2 |
 | 4/16/21 | worked on collision detection| 2 | 
 | 4/17/21 | worked on beta | 2 |
-| 4/19/21 | worked on high scores save and gui | 1 |
+| 4/19/21 | worked on high scores save and gui | 1.5 |
+
+total so far: 25 hrs 
