@@ -10,11 +10,11 @@
 
 | Who |What |Required or Optional | Not Started, In Progress, Complete|
 | :----------- | :-----------: |--------:| --------:| 
-|Difficulty/Level Sequence| Aya & Jacky| Required | in progress |
+|Difficulty/Level Sequence| Aya & Jacky| Required | Done|
 |Save/Load| Briggs| Required| In Progress |
 |New High Score Screen | Jackie | Required | in progress|
-|Level Design | William's | Required | in progress |
-|Cheat Mode| Briggs & William's| Required | in progress |
+|Level Design | William's | Required | Done |
+|Cheat Mode| Briggs & William's| Required | Done|
 |Gameplay Basic| Aya | Required |Done|
 |User Control | William's| Required |in progress|
 |Calculating the extra obstacles/ Secret Level | Aya |Optional | Not Started|
