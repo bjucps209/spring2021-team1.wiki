@@ -3,30 +3,29 @@
 | What | Who |Required or Optional | Not Started, In Progress, Complete|
 | :----------- | :-----------: |--------:| --------:| 
 |Title Screen | Williams & Jackie| Required | Finished |
-|basic funcationally| Williams | Required | Finished |
+|Basic Functionality| Aya| Required | Finished |
 
 # Beta (4/17)
 
 
 | Who |What |Required or Optional | Not Started, In Progress, Complete|
 | :----------- | :-----------: |--------:| --------:| 
-|Difficulty/Level Sequence| Aya & Jacky| Required | Done|
-|Save/Load| Briggs| Required| In Progress |
-|New High Score Screen | Jackie | Required | in progress|
 |Level Design | William's | Required | Done |
-|Cheat Mode| Briggs & William's| Required | Done|
+|Cheat Mode| Aya | Required | Done|
 |Gameplay Basic| Aya | Required |Done|
-|User Control | William's| Required |in progress|
-|Calculating the extra obstacles/ Secret Level | Aya |Optional | Not Started|
-|Power ups/ Easter egg |Optional| Aya| Not Started|
-|Enhance the gui| William's| Optional | Not Started |
 
 # Release Candidate (4/24)
 
 | Who |What |Required or Optional | Not Started, In Progress, Complete|
 | :----------- | :-----------: |--------:| --------:| 
-|William's| Road Map| Required | in progress|
-|Briggs |README| Required |Not Started |
-|Aya |Video record| Required | Not Started |
-|Jacky |Checking Project Journals| Required | Not Started |
+|Power ups| Optional| Jacky & Williams| Done |
+|Calculating the extra obstacles/ Secret Level | Aya |Optional | Not Started|
+|Difficulty/Level Sequence| Aya & Jacky| Required | Done|
+|Save/Load| Briggs| Required| In Progress |
+|User Control | William's & Aya| Required |Done|
+|New High Score Screen | Jackie | Required | in progress|
 
+# Final Release (4/29)
+| Who |What |Required or Optional | Not Started, In Progress, Complete|
+| :----------- | :-----------: |--------:| --------:| 
+|Enhance the gui| William's| Optional | Not Started |
