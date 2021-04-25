@@ -12,3 +12,7 @@ CpS209 - public safety escape
 | 4/6/21|Talked about big picture design with Aya | 1/2 hour |
 | 4/9/21|Working on serialization| 1 |
 | 4/10/21|Working on serialization| 4 |
+| 4/12/21|Working on serialization| .5 |
+| 4/22/21|Working on serialization| 1.25 |
+| 4/23/21|Working on serialization| 1 |
+| 4/24/21|Working on serialization| 6 |
