@@ -19,4 +19,4 @@ CSP 209 - public safety escape
 | 4/22/21 | worked on powerups | 1 |
 | 4/24/21 | worked on final release | 4 |
 
-total so far: 25 hrs 
+total so far: 33 hrs 
