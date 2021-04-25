@@ -12,4 +12,28 @@ CSP 209 - public safety escape
 |4 /6/21| worked on Welcome Screen graphics| 3|
 | 4/10/21| worked on LevelBuilder| 4|
 |4/6/21| worked on LevelBuilder/ Gui GameWindow| 4|
+|4/10/21| group call| 2|
+|4/10/21| worked on level Builder java| 3|
+|4/12/21| worked on LevelBuilder| 3
+|4/14/21| worked on GameWindow| 4|
+|4/17/21| worked on LevelBuilder/GameWindow methods| 4|
+|4/17/21| group call| 30mins|
+|4/19/21| group call| 2|
+|4/19/21| work on Beta completion| 3|
+|4/21/21| Connecting levelBuilder to game Window| 3|
+|4/23/21| connecting levelBuilder to game Window| 5|
+|4/24/21| working on bugs and methods for realease| 5|
+
+
+
+
+
+
+
+
+
+
+
+
+
 
