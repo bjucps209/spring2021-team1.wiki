@@ -16,6 +16,11 @@ CSP 209 - public safety escape
 |4/10/21 | Design and GUI | 10 hours |
 |4/15/21 | Design and GUI | 2 hours |
 |4/17/21 | Design and GUI | 8 hours |
+|4/19/21 | Design and GUI | 5 hours |
+|4/20/21 | Power ups | 4 hours |
+|4/21/21 | GUI | 4 hours 30 mins |
+|4/23/21 | GUI | 2 hours 30 mins|
+|4/24/21 | Finishing touches | 1 hours 30 min|
 
 
 
