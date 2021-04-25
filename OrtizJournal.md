@@ -15,5 +15,8 @@ CSP 209 - public safety escape
 | 4/16/21 | worked on collision detection| 2 | 
 | 4/17/21 | worked on beta | 2 |
 | 4/19/21 | worked on high scores save and gui | 1.5 |
+| 4/21/21 | worked on collision detection| 3 | 
+| 4/22/21 | worked on beta | 1 |
+| 4/24/21 | worked on high scores save and gui | 4 |
 
 total so far: 25 hrs 
