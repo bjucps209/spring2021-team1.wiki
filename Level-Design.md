@@ -1,6 +1,5 @@
 ## Level Design
- The class level design level sequence which define how long the pane is. The build design build a road with obstacles chosen by the player. The player can drag and drop obstacles and create their own level. 
-
+ The Level Design allow the user to design their own level. The user can choose the obstacle they want in their level. The user then clicks on the Start Level button to start their level.
 
 
 
