@@ -12,7 +12,7 @@
 | :----------- | :-----------: |--------:| --------:| 
 |Level Design | William's | Required | Done |
 |Cheat Mode| Aya | Required | Done|
-|Gameplay Basic| Aya | Required |Done|
+|Key Press| Aya & Williams & Jacky | Required |Done|
 
 # Release Candidate (4/24)
 
