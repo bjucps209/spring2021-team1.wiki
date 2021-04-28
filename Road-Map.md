@@ -22,7 +22,6 @@
 |Calculating the extra obstacles/ Secret Level | Aya |Optional | Not Started|
 |Difficulty/Level Sequence| Aya & Jacky| Required | Done|
 |Save/Load| Briggs| Required| In Progress |
-|User Control | William's & Aya| Required |Done|
 |New High Score Screen | Jackie | Required | in progress|
 
 # Final Release (4/29)
