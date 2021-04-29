@@ -1,5 +1,8 @@
 Welcome to the spring2021-team1 wiki!
-![](https://gyazo.com/8b41fee073a826d771c0d9a05999f9df)
+
+![](https://i.gyazo.com/8b41fee073a826d771c0d9a05999f9df.png)
+
+
 team notes: 
 Each team member is expected to contribute 30-50 hours of time over the one month project timeframe.
 30 days until final due date, 5 week -> 8 hours per week on average to reach the 40 hour time contribution per team member. 
