@@ -12,7 +12,7 @@
 | :----------- | :-----------: |--------:| --------:| 
 |Level Design | William's | Required | Done |
 |Cheat Mode| Aya | Required | Done|
-|Key Press| Aya & Williams & Jacky | Required |Done|
+|Key Press| Aya & Williams & Jackie | Required |Done|
 
 # Release Candidate (4/24)
 
@@ -20,9 +20,9 @@
 | :----------- | :-----------: |--------:| --------:| 
 |Power ups| Optional| Jacky & Williams| Done |
 |Calculating the extra obstacles/ Secret Level | Aya |Optional | Not Started|
-|Difficulty/Level Sequence| Aya & Jacky| Required | Done|
+|Difficulty/Level Sequence| Aya & Jackie| Required | Done|
 |Save/Load| Briggs| Required| In Progress |
-|New High Score Screen | Jackie | Required | in progress|
+|New High Score Screen | Jackie | Required | Done|
 
 # Final Release (4/29)
 | Who |What |Required or Optional | Not Started, In Progress, Complete|
