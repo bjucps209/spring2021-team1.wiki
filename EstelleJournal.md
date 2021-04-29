@@ -16,3 +16,4 @@ CpS209 - public safety escape
 | 4/22/21|Working on serialization| 1.25 |
 | 4/23/21|Working on serialization| 1 |
 | 4/24/21|Working on serialization| 6 |
+| 4/28/21|Final touches| 10.25 |
