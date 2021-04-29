@@ -1,7 +1,4 @@
-The data for the game will be stored in a JSON file called "data.json". In the save function: each instance of each model object will be added to an ArrayList. This list will be iterated over and each item will be added to data.json as a json object. The load method will retrieve all of the json objects and populate the game with them.
+The data for the game is saved in a text file called "data.txt" by pressing "s" while playing the game. Each Object has a line for its' type, then a line for each attribute, followed by an "END" line. The load method iterates over each line, appends the appropriate lines to a string and passes that string the right deserialize method.
 
 
-[Sample JSON](https://gyazo.com/e270935a18e8c30f156946b9c7c03cdd)
-
-Peer Review:
-Reviewed by Williams - We are thinking that will need to mess with how the method returns a road.
+![](https://i.gyazo.com/b57a6bf82c43fea7e4479b2e924c2d55.png)
