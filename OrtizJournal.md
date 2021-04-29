@@ -18,5 +18,8 @@ CSP 209 - public safety escape
 | 4/21/21 | worked on bugs | 3 | 
 | 4/22/21 | worked on powerups | 1 |
 | 4/24/21 | worked on final release | 4 |
+| 4/26/21 | worked on Game Logic Bugs | 5 | 
+| 4/27/21 | Worked on Highscores bugs | 5 |
+| 4/28/21 | final release: debugging, testing, comments, and video | 5 |
 
-total so far: 33 hrs 
+total so far: 48 hrs 
