@@ -29,4 +29,4 @@
 | :----------- | :-----------: |--------:| --------:| 
 |Enhance the gui| William's| Optional | Not Started |
 |Save/Load| Briggs| Required| In Progress |
-|High Scores| Jacky| Required| Complete |
+|High Scores| Jackie | Required| Complete |
